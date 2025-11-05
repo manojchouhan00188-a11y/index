@@ -1,289 +1,304 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Chuski Bite — Edible Cups for Tea & Coffee</title>
-  <meta name="description" content="Chuski Bite — Eco-friendly edible cups for tea & coffee. Flavours, sustainability, order & contact.">
-  <meta name="theme-color" content="#f97316">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chuski Bite — Edible Cups | Sip. Bite. Smile.</title>
+  <meta name="description" content="Chuski Bite - 100% edible, eco-friendly cups. Delicious flavours, zero waste." />
   <style>
-    :root{--accent:#f97316;--muted:#6b7280;--bg:#fff;--card:#f8fafc}
-    *{box-sizing:border-box;text-decoration: none;}
-    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5;margin:0;background:var(--bg);color:#111}
-    header{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem;border-bottom:1px solid #eee;position:sticky;top:0;background:linear-gradient(180deg,rgba(255,255,255,0.95),rgba(255,255,255,0.9));backdrop-filter:saturate(140%) blur(4px);z-index:20}
-    .brand{display:flex;gap:.75rem;align-items:center}
-    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#fb923c);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px}
-    nav{display:flex;gap:1rem}
-    nav a{color:var(--muted);text-decoration:none;font-weight:700}
-    .hero{display:grid;grid-template-columns:1fr;gap:1.25rem;padding:2rem 1.5rem;align-items:center}
-    .hero-inner{max-width:980px}
-    h1{font-size:clamp(1.6rem,3.5vw,2.4rem);margin:.25rem 0}
-    p.lead{color:var(--muted);margin:0 0 1rem}
-    .ctas{display:flex;gap:.75rem;flex-wrap:wrap}
-    .btn{background:var(--accent);color:#fff;padding:.6rem .9rem;border-radius:10px;border:0;font-weight:700;cursor:pointer}
-    .btn.ghost{background:transparent;border:2px solid var(--accent);color:var(--accent)}
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:1rem}
-    .card{background:var(--card);padding:1rem;border-radius:12px;border:1px solid #eee}
-    .flavour{font-weight:700;margin-top:.5rem}
-    .section{padding:1.25rem}
-    .grid-2{display:grid;grid-template-columns:1fr;gap:1rem}
-    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
-    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:10px;border:1px solid #eee}
-    .insta{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
-    .insta .post{border-radius:8px;overflow:hidden;border:1px solid #eee;background:#fff}
-    .order-card{background:linear-gradient(180deg,#fff,#fff);padding:1rem;border-radius:12px;border:1px solid #eee}
-    @media(min-width:860px){.hero{grid-template-columns:1fr 420px}.grid-2{grid-template-columns:1fr 1fr}}
-    footer{padding:1rem;border-top:1px solid #eee;color:var(--muted);font-size:.95rem}
-    input,textarea,select{padding:.6rem .75rem;border-radius:8px;border:1px solid #ddd;font:inherit}
-    .dropdown{position:relative;display: block;font-family:cursive;font-weight: bold;
-    font-size: 15px;}
-    .dropdown-menu{position:absolute;top:100%;left:0;display:none;background:white;border-radius:var(--radius);box-shadow:0 4px 10px rgba(0,0,0,0.1);list-style:none;margin:0;padding:8px 0;min-width:160px;}
-    .dropdown-menu li a{display:block;padding:8px 14px;color:#333;text-decoration:none;white-space:nowrap}
-    .dropdown-menu li a:hover{background:#f8f8f8}
-    .dropdown:hover .dropdown-menu{display:block}
-    @media(max-width:320px){nav{display:none}.nav-toggle{display:block;background:transparent;border:0;font-weight:700}}
-    .badge{display:inline-block;padding:.25rem .5rem;border-radius:999px;background:#ffedd5;color:#7c2d12;font-weight:700;font-size:.85rem}
-    .small{font-size:.9rem;color:var(--muted)}
+    :root{
+      --green-700:#2f8f5a;
+      --green-500:#48b36a;
+      --brown-600:#7a4f3a;
+      --cream:#fff8ef;
+      --muted:#666669;
+      --glass: rgba(255,255,255,0.7);
+      --card-shadow: 0 6px 18px rgba(34,34,34,0.08);
+      --radius: 14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--cream),#fff);color:#222}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--green-500),var(--brown-600));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 8px 22px rgba(46,64,56,0.12)}
+    .brand h1{margin:0;font-size:1.125rem}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--green-700);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;padding:36px 0}
+    .hero-left h2{font-size:2.2rem;margin:0 0 12px}
+    .hero-left p{margin:0 0 18px;color:var(--muted);line-height:1.5}
+    .hero-cta{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:12px;border:none;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--green-700);color:white}
+    .btn-ghost{background:transparent;border:2px solid rgba(47,143,90,0.12);color:var(--green-700)}
+
+    .hero-right{background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.85));padding:18px;border-radius:16px;box-shadow:var(--card-shadow)}
+    .cup-preview{display:flex;gap:12px;align-items:center}
+    .cup{width:120px;height:140px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
+    .cup.choc{background:linear-gradient(180deg,#5b3b2b,#3b2a1f)}
+    .cup.van{background:linear-gradient(180deg,#f6e0c6,#eccda7);color:#5b3b2b}
+    .cup.coffee{background:linear-gradient(180deg,#6b4a3e,#4a2f27)}
+    .cup.straw{background:linear-gradient(180deg,#ffb3c6,#ff8fa0);color:#5b2a3a}
+
+    /* Sections */
+    .section{padding:44px 0;border-top:1px dashed rgba(34,34,34,0.03)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+
+    .card{background:white;padding:18px;border-radius:12px;box-shadow:var(--card-shadow)}
+    .features{display:flex;gap:12px;align-items:flex-start}
+    .feature-icon{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--green-500),#7ccf95);display:flex;align-items:center;justify-content:center;color:white;font-weight:800}
+
+    /* Product cards */
+    .product-card{display:flex;gap:12px;align-items:center;padding:12px;border-radius:12px;background:linear-gradient(180deg,#fff,#fff);box-shadow:0 6px 18px rgba(34,34,34,0.06)}
+    .product-thumb{width:72px;height:72px;border-radius:10px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:800;color:white}
+
+    .flavour.choc{background:linear-gradient(135deg,#6b3f2e,#3d2418)}
+    .flavour.van{background:linear-gradient(135deg,#f6e7d1,#ead3b1);color:#6b3f2e}
+    .flavour.coffee{background:linear-gradient(135deg,#7b4e3f,#4b2f25)}
+    .flavour.straw{background:linear-gradient(135deg,#ffb3c6,#ff8fa0);color:#6b2b3a}
+
+    .product-info h4{margin:0 0 6px}
+    .product-info p{margin:0;color:var(--muted);font-size:0.95rem}
+    .buy{margin-left:auto}
+
+    /* Footer / contact */
+    .contact-wrap{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+    form{min-width:260px;max-width:520px}
+    .form-row{display:flex;gap:12px}
+    input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(34,34,34,0.06)}
+    textarea{min-height:110px}
+    .socials{display:flex;gap:8px}
+    .socials a{padding:10px;border-radius:10px;text-decoration:none;background:var(--glass);display:inline-flex;align-items:center;gap:8px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .hero-right{order:-1}
+      .brand h1{font-size:1rem}
+    }
   </style>
 </head>
 <body>
-  <!-- Chuski Bite — single page with gallery, order (WhatsApp), instagram-style feed, hosting notes in comments -->
-  <header>
-    <div class="brand">
-      <div class="logo"><svg width="100%" height="100%">
-  <image href="/IMG-20251030-WA0000-removebg-preview.png" width="100%";height="100%">
-</svg></div>
-      <div>
-        <div style="font-weight:800">Chuski Bite</div>
-        <div style="font-size:.85rem;color:var(--muted)">Edible cups • Eco-friendly</div>
-      </div>
-    </div>
-    <div>
-      <li class="dropdown">
-              <a href="#">Menu ▾</a>
-              <ul class="dropdown-menu">
-                <li><a href="#about">About</a></li>
-                <li><a href="#flavours">Flavours</a></li>
-                <li><a href="#order">Order</a></li>
-                <li><a href="#social">Social</a></li>
-                <li><a href="#contact">Contact</a></li>
-              </ul>
-            </li>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-inner">
-        <span class="badge">New — Tea & Coffee friendly</span>
-        <h1>Chuski Bite — Edible cups for your chai & coffee</h1>
-        <p class="lead">Swad bhara cup jo peekar bhi jaye — plastic ka end. Flavours: Masala, Elaichi, Chocolate & Coffee-friendly. Eco-friendly aur tasty.</p>
-        <div class="ctas">
-          <button class="btn" onclick="scrollToSection('flavours')">Explore Flavours</button>
-          <button class="btn ghost" onclick="scrollToSection('order')">Order Now</button>
-        </div>
-        <div style="margin-top:1rem;color:var(--muted)">Location: India — Delivery & bulk orders available.</div>
-
-        <div style="margin-top:1.25rem;display:grid;gap:.75rem;max-width:560px">
-          <div class="card small">✔ Heat-tested: Holds hot chai up to 7–8 minutes of sipping for coffee-friendly variant.</div>
-          <div class="card small">✔ Compostable packaging available for bulk orders.</div>
-        </div>
-      </div>
-
-      <aside class="hero-img" aria-hidden="true">
-        <svg width="420" height="300">
-  <image href="/IMG-20251101-WA0123-removebg-preview (1).png" width="420" height="300" />
-</svg>
-        <div style="margin-top:.75rem;font-size:.95rem;color:var(--muted)">Perfect with hot chai — holds up to 150ml (hot beverage tested).</div>
-      </aside>
-    </section>
-
-    <section id="about" class="section">
-      <h2>About Chuski Bite</h2>
-      <div class="grid-2">
-        <p style="color:var(--muted)">Chuski Bite banata hai edible cups jo ghar, cafe aur events ke liye best hain. Humara mission: single-use plastic ko kam karna aur taste ko behtar banana. Cups digestible, flavorful aur compostable ingredients se bante hain.</p>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">CB</div>
         <div>
-          <h3>Use cases</h3>
-          <ul style="margin:0;padding-left:1.15rem;color:var(--muted)">
-            <li>Street vendors / chaiwalas</li>
-            <li>Cafes — in-store sustainable swap</li>
-            <li>Events & catering — novelty plus less waste</li>
-          </ul>
+          <h1>Chuski Bite</h1>
+          <div style="font-size:12px;color:var(--muted)">Edible cups • Zero waste • Pure taste</div>
         </div>
       </div>
-    </section>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#products">Buy Now</a>
+      </nav>
+    </header>
 
-    <section id="flavours" class="section">
-      <h2>Popular Flavours</h2>
-      <div class="cards">
-        <div class="card">
-          <div style="font-size:1.05rem">Masala Chai Cup</div>
-          <div class="flavour">Spiced — goes with hot chai</div>
-          <p style="color:var(--muted);margin:.5rem 0 0">Warm spice blend soaks the tea aroma. Shelf: 7 days sealed.</p>
-        </div>
-        <div class="card">
-          <div style="font-size:1.05rem">Elaichi (Cardamom)</div>
-          <div class="flavour">Aromatic & delicate</div>
-          <p style="color:var(--muted);margin:.5rem 0 0">Light, fragrant cup perfect for premium teas.</p>
-        </div>
-        <div class="card">
-          <div style="font-size:1.05rem">Chocolate</div>
-          <div class="flavour">Sweet & dessert-like</div>
-          <p style="color:var(--muted);margin:.5rem 0 0">Pairs well with coffee or as a dessert cup for cold treats.</p>
-        </div>
-        <div class="card">
-          <div style="font-size:1.05rem">Coffee-friendly</div>
-          <div class="flavour">Robust & heat-stable</div>
-          <p style="color:var(--muted);margin:.5rem 0 0">Formulation tested for hot coffee — holds shape for 5–8 minutes of sipping.</p>
-        </div>
-      </div>
-    </section>
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h2>Sip. Bite. Smile.</h2>
+          <p>Chuski Bite brings you 100% edible, delicious cups — made from natural ingredients, fully biodegradable and designed to make every sip zero waste.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#products">Explore Flavours</a>
+            <button class="btn btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+          </div>
 
-    <section id="gallery" class="section">
-      <h2>Photo Gallery</h2>
-      <p class="small">(Placeholder images included — replace with your product photos for best results.)</p>
-      <div class="gallery">
-        <!-- Inline SVG placehol.ders as data URLs; replace src with real images -->
-        <svg width="100%" height="100%">
-  <image href="/IMG-20251101-WA0123-removebg-preview (1).png" width="100%" height="100%" />
-</svg>
-        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23f0fdf4'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23316f3b' font-size='20'>Cup 2</text></svg>" alt="">
-        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23eef2ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23373cbb' font-size='20'>Cup 3</text></svg>" alt="">
-        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23fff7ed'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23fb923c' font-size='20'>Cup 4</text></svg>" alt="">
-      </div>
-    </section>
+          <div style="margin-top:18px;color:var(--muted);font-size:0.95rem">Free shipping on trial packs. Bulk orders for cafes & events — contact for B2B pricing.</div>
+        </div>
 
-    <section id="order" class="section">
-      <h2>Order — Quick WhatsApp Checkout</h2>
-      <div style="display:grid;grid-template-columns:1fr;gap:1rem;max-width:760px">
-        <div class="order-card">
-          <form id="order-form" onsubmit="return handleOrder(event)">
-            <label>Naam (required)<br><input id="o-name" required placeholder="Aapka naam"></label>
-            <label>Email<br><input id="o-email" type="email" placeholder="optional"></label>
-            <label>Phone (required)<br><input id="o-phone" required placeholder="+91xxxxxxxxxx"></label>
-            <label>Flavour<br>
-              <select id="o-flavour">
-                <option>Masala Chai</option>
-                <option>Elaichi</option>
-                <option>Chocolate</option>
-                <option>Coffee-friendly</option>
-              </select>
-            </label>
-            <label>Quantity<br><input id="o-qty" type="number" min="1" value="10"></label>
-            <label>Delivery city / notes<br><input id="o-city" placeholder="Delhi, Jaipur..."></label>
-            <div style="display:flex;gap:.5rem;margin-top:.5rem">
-              <button class="btn" type="submit">Pay / Order via WhatsApp</button>
-              <button class="btn ghost" type="button" onclick="resetOrder()">Reset</button>
+        <div class="hero-right">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <strong style="font-size:1rem">Popular Flavours</strong>
+            <span style="font-size:12px;color:var(--muted)">Best seller: Chocolate</span>
+          </div>
+          <div class="cup-preview">
+            <div class="cup choc">Choc</div>
+            <div class="cup van">Van</div>
+            <div class="cup coffee">Cof</div>
+            <div class="cup straw">Str</div>
+          </div>
+          <div style="margin-top:14px;color:var(--muted);font-size:0.95rem">Our cups are lightly coated on the inside for a leak-resistant sip and packed with natural flavours — gluten-free options available.</div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="grid" style="align-items:center">
+          <div>
+            <h3>We believe sustainability can be delicious</h3>
+            <p style="color:var(--muted);line-height:1.5">At Chuski Bite, we craft edible cups from wholesome ingredients so you can enjoy your beverage — then enjoy the cup too. No plastic, no mess, just taste. Perfect for cafes, events, and eco-conscious households.</p>
+            <div style="margin-top:12px;display:flex;gap:10px">
+              <a class="btn btn-primary" href="#contact">Order Sample</a>
+              <a class="btn btn-ghost" href="#products">See Flavours</a>
             </div>
-            <div id="order-msg" class="small" style="margin-top:.5rem;color:var(--muted)"></div>
+          </div>
+
+          <div>
+            <div class="card">
+              <div style="display:flex;gap:12px;align-items:center">
+                <div class="feature-icon">🌍</div>
+                <div>
+                  <strong>Zero waste</strong>
+                  <div style="color:var(--muted);font-size:0.95rem">Made from natural, biodegradable ingredients — no single-use plastic.</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="height:12px"></div>
+
+            <div class="card">
+              <div style="display:flex;gap:12px;align-items:center">
+                <div class="feature-icon">🍪</div>
+                <div>
+                  <strong>Delicious options</strong>
+                  <div style="color:var(--muted);font-size:0.95rem">Flavours like chocolate, vanilla, coffee & strawberry — tasty and sturdy.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <h3>Our Flavours</h3>
+        <div class="grid" style="margin-top:14px">
+          <div class="product-card">
+            <div class="product-thumb flavour choc">Choc</div>
+            <div class="product-info">
+              <h4>Chocolate Delight</h4>
+              <p>Rich cocoa-infused cup with a slightly crunchy bite. Perfect with coffee or milk drinks.</p>
+            </div>
+            <div class="buy">
+              <a class="btn btn-primary" href="#contact">Buy Sample</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-thumb flavour van">Van</div>
+            <div class="product-info">
+              <h4>Vanilla Classic</h4>
+              <p>Lightly sweet vanilla cup that pairs well with tea and cold brews.</p>
+            </div>
+            <div class="buy">
+              <a class="btn btn-primary" href="#contact">Buy Sample</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-thumb flavour coffee">Cof</div>
+            <div class="product-info">
+              <h4>Coffee Crunch</h4>
+              <p>Bold coffee-flavoured cup for espresso lovers — try with a hot latte.</p>
+            </div>
+            <div class="buy">
+              <a class="btn btn-primary" href="#contact">Buy Sample</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-thumb flavour straw">Str</div>
+            <div class="product-info">
+              <h4>Strawberry Twist</h4>
+              <p>Fruity and fun — great for cold drinks and dessert-style beverages.</p>
+            </div>
+            <div class="buy">
+              <a class="btn btn-primary" href="#contact">Buy Sample</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="why" class="section">
+        <h3>Why choose Chuski Bite?</h3>
+        <div class="grid" style="margin-top:12px">
+          <div class="card">
+            <h4>Eco-first</h4>
+            <p style="color:var(--muted)">We reduce single-use waste and use responsible sourcing for ingredients.</p>
+          </div>
+          <div class="card">
+            <h4>Food-grade & Safe</h4>
+            <p style="color:var(--muted)">Tested for food safety and shelf-stable with simple storage instructions.</p>
+          </div>
+          <div class="card">
+            <h4>Custom Orders</h4>
+            <p style="color:var(--muted)">Cafes & events can order custom sizes, flavours, and packaging.</p>
+          </div>
+          <div class="card">
+            <h4>Support Local</h4>
+            <p style="color:var(--muted)">Made with local ingredients and produced responsibly.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h3>Contact & Orders</h3>
+        <div class="contact-wrap" style="margin-top:12px">
+          <form onsubmit="handleSubmit(event)">
+            <div style="display:flex;gap:8px;margin-bottom:8px">
+              <input name="name" placeholder="Your name" required />
+              <input name="email" placeholder="Email" required />
+            </div>
+            <div style="margin-bottom:8px">
+              <input name="phone" placeholder="Phone (WhatsApp)" />
+            </div>
+            <div style="margin-bottom:8px">
+              <textarea name="message" placeholder="Message (eg. sample pack, wholesale)" required></textarea>
+            </div>
+            <div style="display:flex;gap:10px;align-items:center">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <a class="btn btn-ghost" href="https://wa.me/9201298961" target="_blank">WhatsApp</a>
+            </div>
+            <div id="form-res" style="margin-top:10px;color:var(--green-700);font-weight:600;display:none"></div>
           </form>
 
-          <p class="small" style="margin-top:.5rem">Note: This site uses a WhatsApp link to place orders. Replace the placeholder business number in the code with your real WhatsApp-enabled number for customers to contact you directly.</p>
+          <div style="min-width:200px">
+            <div class="card" style="margin-bottom:10px">
+              <strong>Follow us</strong>
+              <div style="margin-top:8px" class="socials">
+                <a href="https://instagram.com/" target="_blank">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <strong>Wholesale & Events</strong>
+              <p style="color:var(--muted);margin-top:6px">For cafe partnerships and event orders, message us with your requirements and we will reply with pricing.</p>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="insta" class="section">
-      <h2>Social / Awareness</h2>
-      <p class="small">Instagram-style posts (mock). Replace with your real social links or embed later.</p>
-      <div class="insta">
-        <div class="post"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%' height='100%' fill='%23fff7ed'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23fb923c' font-size='18'>Post 1</text></svg>" alt="post"></div>
-        <div class="post"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%' height='100%' fill='%23f0fdf4'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23316f3b' font-size='18'>Post 2</text></svg>" alt="post"></div>
-        <div class="post"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%' height='100%' fill='%23eef2ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23373cbb' font-size='18'>Post 3</text></svg>" alt="post"></div>
-        <div class="post"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%' height='100%' fill='%23fff7ed'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23fb923c' font-size='18'>Post 4</text></svg>" alt="post"></div>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact">
-      <h2>Contact / Bulk Orders</h2>
-      <form id="contact-form" onsubmit="return handleSubmit(event)">
-        <label>Naam (required)
-          <input type="text" id="name" required placeholder="Aapka naam">
-        </label>
-        <label>Email (required)
-          <input type="email" id="email" required placeholder="email@example.com">
-        </label>
-        <label>Message / Order details
-          <textarea id="message" rows="4" placeholder="Kitne pieces, flavour, delivery city..."></textarea>
-        </label>
-        <div style="display:flex;gap:.5rem">
-          <button type="submit" class="btn">Send</button>
-          <button type="button" class="btn ghost" onclick="resetForm()">Reset</button>
-        </div>
-        <div id="form-msg" style="color:var(--muted);margin-top:.5rem"></div>
-      </form>
-    </section>
-
-  </main>
-
-  <footer>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
-      <div>© <strong>Chuski Bite</strong> — Edible Cups • Made in India</div>
-      <div style="color:var(--muted)">Follow us on <a href="#" style="color:var(--accent);text-decoration:none">Instagram</a> • Phone: <strong>+91-9201298961</strong></div>
-    </div>
-  </footer>
+      <footer style="padding:28px 0;text-align:center;color:var(--muted)">
+        © <span id="year"></span> Chuski Bite. All rights reserved.
+      </footer>
+    </main>
+  </div>
 
   <script>
-    // Replace this placeholder with your real WhatsApp-enabled number (without + or leading zeros), e.g. 911234567890
-    const BUSINESS_NUMBER = '9201298961';
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-    function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
-
-    // Contact form (simple client-side simulation)
     function handleSubmit(e){
       e.preventDefault();
-      const name=document.getElementById('name').value.trim();
-      const email=document.getElementById('email').value.trim();
-      const message=document.getElementById('message').value.trim();
-      const msg=document.getElementById('form-msg');
-      if(!name||!email){msg.textContent='Naam aur email zaroori hain.';return false}
-      msg.textContent='Shukriya '+name+'! Ham aapse jald contact karenge.';
-      e.target.reset();
-      return false;
+      const f = e.target;
+      const data = {name:f.name.value,email:f.email.value,phone:f.phone.value,message:f.message.value};
+      // Simulate a send (replace with your backend endpoint)
+      console.log('contact send',data);
+      const res = document.getElementById('form-res');
+      res.style.display = 'block';
+      res.textContent = 'Thanks ' + (data.name||'there') + '! We received your message — we will contact you shortly.';
+      f.reset();
     }
-    function resetForm(){document.getElementById('contact-form').reset();document.getElementById('form-msg').textContent=''}
-
-    // Order form — builds a WhatsApp message and opens chat
-    function handleOrder(e){
-      e.preventDefault();
-      const name=document.getElementById('o-name').value.trim();
-      const phone=document.getElementById('o-phone').value.trim();
-      const flavour=document.getElementById('o-flavour').value;
-      const qty=document.getElementById('o-qty').value;
-      const city=document.getElementById('o-city').value.trim();
-      const msgEl=document.getElementById('order-msg');
-      if(!name||!phone){msgEl.textContent='Naam aur phone number zaroori hain.';return false}
-      const message = encodeURIComponent(`Hi Chuski Bite!\nName: ${name}\nPhone: ${phone}\nFlavour: ${flavour}\nQuantity: ${qty}\nCity/Notes: ${city}\nPlease reply with price & delivery details.`);
-      // Open WhatsApp chat with your business number
-      const waUrl = `https://wa.me/${BUSINESS_NUMBER}?text=${message}`;
-      msgEl.textContent='Opening WhatsApp...';
-      window.open(waUrl, '_blank');
-      return false;
-    }
-    function resetOrder(){document.getElementById('order-form').reset();document.getElementById('order-msg').textContent=''}
-
-    // Mobile nav toggle
-    const toggle=document.querySelector('.nav-toggle');
-    const nav=document.getElementById('main-nav');
-    toggle&&toggle.addEventListener('click',()=>{
-      const open = nav.style.display!=='flex';
-      nav.style.display = open ? 'flex' : 'none';
-      toggle.setAttribute('aria-expanded', open)
-    })
   </script>
-
-  <!--
-    Hosting guide (quick):
-    1) GitHub Pages (free):
-       - Create a GitHub repo, add this index.html at root, commit.
-       - In repo Settings -> Pages -> Source: choose 'main' branch and '/' folder -> Save.
-       - Your site will be live at https://<username>.github.io/<repo>/ within a minute.
-    2) Netlify (free tier):
-       - Sign up at netlify.com, "New site from Git", connect your GitHub repo, pick branch, deploy.
-       - Netlify gives continuous deploys on push and provides a free domain (and custom domain support).
-    3) Replace placeholders: update BUSINESS_NUMBER, images (in /images/ or remote URLs), and social links.
-    4) If you want form submissions stored: add a simple server (Node/Express) or use forms services (Formspree, Getform) and change form action accordingly.
-  -->
-
 </body>
 </html>
